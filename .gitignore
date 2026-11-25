@@ -1,0 +1,23 @@
+# IDE, dependencies and build outputs
+.DS_Store
+.idea/
+.gradle/
+**/build/
+**/DerivedData/
+**/xcuserdata/
+node_modules/
+artifacts/
+
+# Local machine settings and signing files
+local.properties
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+
+# Local credentials and private signing keys
+.env
+.env.*
+!.env.example
+*.p8
+*.key

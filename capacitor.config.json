@@ -1,0 +1,15 @@
+{
+  "appId": "app.fittrack.mobile",
+  "appName": "FoodRhythm",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "ios": {
+    "contentInset": "automatic"
+  },
+  "server": {
+    "url": "https://app-improvement-garden.lovable.app",
+    "cleartext": false
+  }
+}
