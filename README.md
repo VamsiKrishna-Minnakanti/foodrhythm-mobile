@@ -1,6 +1,6 @@
 # FoodRhythm Mobile
 
-FoodRhythm has one Android app and one iOS app. Both use Capacitor to load the same [published FoodRhythm app](https://app-improvement-garden.lovable.app/), including accounts, food search, meal logging, reports, and SaviAI. Web updates arrive through that URL. An internet connection is required.
+FoodRhythm has one Android app and one iOS app. Both use Capacitor to load the same [published FoodRhythm app](https://foodrhythm.lovable.app/), including accounts, food search, meal logging, reports, and SaviAI. Web updates arrive through that URL. An internet connection is required.
 
 The Android application ID and iOS bundle ID are both `app.fittrack.mobile`. Mobile configuration lives in `capacitor.config.json`. The files in `www/` are a setup fallback. The live FoodRhythm UI and backend are managed in Lovable.
 
