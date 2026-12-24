@@ -14,7 +14,7 @@ import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.Json
 
 /**
- * Native Android Capacitor bridge exposing VeriSync v0.1.0 epistemic provenance gating
+ * Native Android Capacitor bridge exposing VeriSync v0.2.0 epistemic provenance gating
  * and zero-PII aggregate telemetry directly to the FoodRhythm mobile shell.
  */
 @CapacitorPlugin(name = "VeriSync")
