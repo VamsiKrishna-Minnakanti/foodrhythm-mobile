@@ -52,3 +52,7 @@ The local unsigned IPA is intended for package inspection. Installing on an iPho
 ## Device validation
 
 Check email sign-in, food search, camera permissions, barcode scanning, meal sync, and SaviAI on both platforms. Google sign-in in an embedded WebView still needs real-device validation. Existing logs stored only in a web browser are available in the mobile app after they have synced to the signed-in account.
+
+## Status
+
+Active development. Android debug builds and native VeriSync integration are in place; real-device Google sign-in validation in embedded WebView and store distribution are still in progress.
